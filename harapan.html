@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Harapan dan refleksi diri Farhan di momen Idul Fitri - Menjadi pribadi yang lebih baik" />
+    <meta name="keywords" content="refleksi, harapan, lebaran, farhan, resolusi" />
+    <title>Harapan & Refleksi | Farhan</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #0a2f2a;
+            --primary-green: #1a5a4a;
+            --accent-gold: #d4a843;
+            --accent-gold-light: #f0c674;
+            --soft-cream: #fef9e8;
+            --warm-gray: #f5f3ef;
+            --text-dark: #2c2c2c;
+            --text-muted: #6b6b6b;
+            --card-shadow: 0 20px 35px -15px rgba(0, 0, 0, 0.1);
+            --success-light: #e8f5e9;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, var(--soft-cream) 0%, #ffffff 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .display-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--warm-gray);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-gold);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-green);
+        }
+
+        /* Hero Section */
+        .hero-refleksi {
+            position: relative;
+            background: linear-gradient(125deg, var(--primary-dark) 0%, var(--primary-green) 100%);
+            padding: 140px 0 100px;
+            overflow: hidden;
+        }
+
+        .hero-refleksi::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -20%;
+            width: 80%;
+            height: 160%;
+            background: radial-gradient(circle, rgba(212, 168, 67, 0.12) 0%, transparent 70%);
+            transform: rotate(25deg);
+            pointer-events: none;
+        }
+
+        .hero-refleksi::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 80px;
+            background: linear-gradient(to top, var(--soft-cream), transparent);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .breadcrumb-custom {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(10px);
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb-custom a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .breadcrumb-custom a:hover {
+            color: var(--accent-gold);
+        }
+
+        .hero-title {
+            font-size: 3.8rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-title .highlight {
+            color: var(--accent-gold);
+            font-style: italic;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            max-width: 550px;
+            line-height: 1.7;
+        }
+
+        .eid-badge {
+            display: inline-block;
+            background: rgba(212, 168, 67, 0.2);
+            backdrop-filter: blur(8px);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin-top: 1rem;
+            border: 1px solid rgba(212, 168, 67, 0.4);
+        }
+
+        /* Back Button */
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            border: 1px solid rgba(26, 90, 74, 0.15);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            color: var(--primary-green);
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        }
+
+        .back-button:hover {
+            background: var(--primary-green);
+            color: white;
+            transform: translateX(-6px);
+            box-shadow: 0 8px 20px rgba(26, 90, 74, 0.2);
+            border-color: transparent;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 80px 0;
+        }
+
+        /* Reflection Card */
+        .reflection-card {
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: all 0.4s ease;
+        }
+
+        .reflection-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 45px -20px rgba(0, 0, 0, 0.25);
+        }
+
+        .card-header-decoration {
+            background: linear-gradient(135deg, var(--primary-green), #2d7a64);
+            padding: 2rem 2rem 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-header-decoration::before {
+            content: '✨';
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            font-size: 8rem;
+            opacity: 0.1;
+            pointer-events: none;
+        }
+
+        .card-header-decoration h2 {
+            color: white;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-header-decoration p {
+            color: rgba(255, 255, 255, 0.85);
+            margin: 0;
+        }
+
+        .card-body-content {
+            padding: 2rem;
+        }
+
+        /* Quote Section */
+        .quote-section {
+            background: linear-gradient(115deg, var(--soft-cream), #fff5e8);
+            border-radius: 24px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .quote-icon {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            opacity: 0.5;
+            margin-bottom: 1rem;
+        }
+
+        .quote-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--primary-dark);
+            line-height: 1.6;
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Resolutions */
+        .resolutions-section {
+            margin: 2rem 0;
+        }
+
+        .section-label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-label i {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+        }
+
+        .section-label h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0;
+            color: var(--primary-dark);
+        }
+
+        .resolutions-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .resolution-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.2rem;
+            background: var(--warm-gray);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .resolution-item:hover {
+            background: var(--soft-cream);
+            transform: translateX(8px);
+        }
+
+        .resolution-check {
+            width: 32px;
+            height: 32px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-gold);
+            font-size: 1rem;
+            flex-shrink: 0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .resolution-text {
+            flex: 1;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        /* Vision Cards */
+        .vision-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .vision-card {
+            text-align: center;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, white, var(--warm-gray));
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .vision-card:hover {
+            transform: translateY(-5px);
+            background: white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .vision-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(212, 168, 67, 0.12);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 1rem;
+            color: var(--accent-gold);
+        }
+
+        .vision-card h4 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .vision-card p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* Signature Section */
+        .signature-section {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 2px dashed rgba(212, 168, 67, 0.3);
+            text-align: center;
+        }
+
+        .signature-img {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-green), var(--accent-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2rem;
+            font-weight: bold;
+            color: white;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .signature-section p {
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .signature-name {
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-dark);
+            color: white;
+            padding: 3rem 0;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-up {
+            animation: fadeInUp 0.7s ease forwards;
+        }
+
+        /* Responsive */
+        @media (max-width: 991px) {
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            .quote-text {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            .hero-refleksi {
+                padding: 100px 0 70px;
+            }
+            .card-body-content {
+                padding: 1.5rem;
+            }
+            .vision-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 1.9rem;
+            }
+            .vision-grid {
+                grid-template-columns: 1fr;
+            }
+            .resolution-item {
+                padding: 0.8rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero-refleksi">
+        <div class="container hero-content">
+            <div class="row">
+                <div class="col-lg-8 text-center text-lg-start">
+                    <div class="breadcrumb-custom">
+                        <a href="index.html"><i class="fas fa-home me-1"></i> Beranda</a>
+                        <span style="color: rgba(255,255,255,0.6);">/</span>
+                        <span style="color: var(--accent-gold);">Harapan & Refleksi</span>
+                    </div>
+                    <h1 class="hero-title text-white">
+                        Harapan & <br>
+                        <span class="highlight">Refleksi Diri</span>
+                    </h1>
+                    <p class="hero-subtitle text-white-50">
+                        Mengambil hikmah dari perjalanan yang telah dilalui, menata langkah untuk masa depan yang lebih bermakna.
+                    </p>
+                    <div class="eid-badge text-white">
+                        <i class="fas fa-star-and-crescent me-2"></i> Edisi Syawal 1447 H
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <a href="index.html" class="back-button">
+                        <i class="fas fa-arrow-left"></i> Kembali ke Beranda
+                    </a>
+
+                    <div class="reflection-card animate-up" style="animation-delay: 0.1s;">
+                        <div class="card-header-decoration">
+                            <h2>Titik Balik Kemenangan</h2>
+                            <p>Momen untuk merenung dan melangkah lebih baik</p>
+                        </div>
+                        <div class="card-body-content">
+                            <!-- Quote Section -->
+                            <div class="quote-section">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-right"></i>
+                                </div>
+                                <div class="quote-text">
+                                    "Idul Fitri bukan sekadar akhir dari Ramadan, tetapi awal dari perjalanan baru. Momen ini adalah waktu yang tepat untuk merefleksikan diri, memohon maaf, dan menanamkan niat yang kuat untuk menjadi pribadi yang lebih baik."
+                                </div>
+                            </div>
+
+                            <!-- Resolutions Section -->
+                            <div class="resolutions-section">
+                                <div class="section-label">
+                                    <i class="fas fa-pen-fancy"></i>
+                                    <h3>Niat & Resolusi</h3>
+                                </div>
+                                <div class="resolutions-grid">
+                                    <div class="resolution-item" onclick="toggleResolution(this)">
+                                        <div class="resolution-check">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="resolution-text">
+                                            Meningkatkan disiplin dan produktivitas dalam belajar
+                                        </div>
+                                    </div>
+                                    <div class="resolution-item" onclick="toggleResolution(this)">
+                                        <div class="resolution-check">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="resolution-text">
+                                            Lebih konsisten dalam mengerjakan proyek akademik (termasuk GIS)
+                                        </div>
+                                    </div>
+                                    <div class="resolution-item" onclick="toggleResolution(this)">
+                                        <div class="resolution-check">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="resolution-text">
+                                            Tetap meluangkan waktu untuk hobi agar pikiran tetap segar
+                                        </div>
+                                    </div>
+                                    <div class="resolution-item" onclick="toggleResolution(this)">
+                                        <div class="resolution-check">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="resolution-text">
+                                            Menjadi pribadi yang lebih bermanfaat bagi keluarga dan teman
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Vision Cards -->
+                            <div class="vision-grid">
+                                <div class="vision-card">
+                                    <div class="vision-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <h4>Akademik</h4>
+                                    <p>Target IPK 3.8+ dan proyek riset yang impactful</p>
+                                </div>
+                                <div class="vision-card">
+                                    <div class="vision-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <h4>Karir</h4>
+                                    <p>Membangun portofolio yang kuat di bidang GIS</p>
+                                </div>
+                                <div class="vision-card">
+                                    <div class="vision-icon">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <h4>Keluarga</h4>
+                                    <p>Lebih banyak quality time dan komunikasi</p>
+                                </div>
+                                <div class="vision-card">
+                                    <div class="vision-icon">
+                                        <i class="fas fa-moon"></i>
+                                    </div>
+                                    <h4>Spiritual</h4>
+                                    <p>Konsisten menjaga ibadah pasca Ramadhan</p>
+                                </div>
+                            </div>
+
+                            <!-- Signature Section -->
+                            <div class="signature-section">
+                                <div class="signature-img">
+                                    F
+                                </div>
+                                <p class="fst-italic">"Semoga Allah menerima amalan kita dan mempertemukan kita dengan Ramadan berikutnya."</p>
+                                <div class="signature-name">Farhan — Syawal 1447 H</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Motivational Note -->
+                    <div class="text-center mt-4 animate-up" style="animation-delay: 0.2s;">
+                        <p class="text-muted small">
+                            <i class="fas fa-leaf me-1" style="color: var(--accent-gold);"></i> 
+                            Setiap langkah kecil hari ini adalah fondasi untuk masa depan yang lebih cerah
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h4 class="mb-2" style="font-family: 'Playfair Display', serif;">Farhan<span style="color: var(--accent-gold);">.</span></h4>
+                    <p class="mb-0 opacity-75 small">#LebaranRefleksi • Menjadi versi terbaik dari diri sendiri</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0 small opacity-50">© 2026 Farhan. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Toggle resolution completion with visual feedback
+        function toggleResolution(element) {
+            const checkDiv = element.querySelector('.resolution-check');
+            const icon = checkDiv.querySelector('i');
+            
+            if (element.classList.contains('completed')) {
+                element.classList.remove('completed');
+                icon.classList.remove('fa-check-circle');
+                icon.classList.add('fa-check');
+                checkDiv.style.background = 'white';
+                element.style.opacity = '1';
+            } else {
+                element.classList.add('completed');
+                icon.classList.remove('fa-check');
+                icon.classList.add('fa-check-circle');
+                checkDiv.style.background = 'var(--accent-gold)';
+                checkDiv.style.color = 'white';
+                element.style.opacity = '0.7';
+            }
+        }
+
+        // Smooth reveal on scroll
+        const revealElements = document.querySelectorAll('.reflection-card, .vision-card');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+        revealElements.forEach(el => {
+            if (!el.classList.contains('animate-up')) {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(25px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                revealObserver.observe(el);
+            }
+        });
+
+        // Initialize resolution items with default unchecked state
+        document.querySelectorAll('.resolution-item').forEach(item => {
+            const checkDiv = item.querySelector('.resolution-check');
+            checkDiv.style.background = 'white';
+            checkDiv.style.color = 'var(--accent-gold)';
+        });
+    </script>
+</body>
+</html>
